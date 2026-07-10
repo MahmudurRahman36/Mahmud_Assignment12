@@ -1,0 +1,4 @@
+credentials/
+*.pem
+action-plan.md
+node_modules/
