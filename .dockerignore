@@ -1,0 +1,8 @@
+node_modules
+.git
+test
+*.md
+credentials
+action-plan.md
+.github
+.vscode

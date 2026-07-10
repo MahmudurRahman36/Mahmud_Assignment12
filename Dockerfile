@@ -1,15 +1,15 @@
-FROM node:18-alpine
+FROM node:22-alpine
 
-WORKDIR /app 
+WORKDIR /app
 
 COPY package*.json ./
 
-RUN npm install --production
+RUN npm ci --omit=dev
 
-COPY . . 
+COPY . .
 
 EXPOSE 5000
 
 ENV PORT=5000
 
-CMD ["npm", "start"]
+CMD ["node", "src/server.js"]
