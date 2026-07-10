@@ -2,6 +2,7 @@ credentials/
 *.pem
 action-plan.md
 submission.md
+screenshots/
 
 # Logs
 logs
